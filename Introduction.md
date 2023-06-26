@@ -5,6 +5,7 @@ The game starts with the main character crashing on another planet. The player t
 [Trailer](https://www.youtube.com/watch?v=6Njj-8KMFJI)
 
 ## About the Team
+### Programmers
 * Duarte Sardão
 * Emanuel Trigo
 * Fabio Huang
