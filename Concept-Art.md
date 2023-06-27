@@ -15,7 +15,7 @@ In our AI mockups, we were mostly figuring out what specifies our main character
 
 ![Fourth](https://cdn.discordapp.com/attachments/1089273764686077952/1091314053156184114/DALLE_2023-03-31_11.51.57_-_old_diving_suit.png "Diving suit idea, although not low-poly")
 
-![Five](https://cdn.discordapp.com/icons/1085961595726868560/152d59458d53dc0a073dcd57c71954ea.webp?size=128 "Final Generation and discord server icon")
+![Five](https://cdn.discordapp.com/attachments/1085961597127770204/1123191710902657054/35a94815-e6ae-4cd2-ba13-4daf7c1c54c5.jpg "Final Generation and discord server icon")
 
 While maybe not strictly concept art, we also devised a simply mock-up design before working on our open world, which was mostly followed on.
 
