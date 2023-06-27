@@ -1,6 +1,6 @@
 # Game Play
 
-The game has two main objectives:
+The game has two main missions, with the final objective of escaping from the planet in mind:
 
 1. Find all the missing tapes
 2. Escape from the planet
