@@ -3,7 +3,7 @@ In the first step of development, we sought to develop some concept art to groun
 Among game references for artstyle we spoke about
 * Bioshock
 * Astroneer
-* Outer Worlds
+* Outer Wilds
 
 In our AI mockups, we were mostly figuring out what specifies our main character should be and debating space vs diving suits. We also sought to envision what a low-poly model would look like.
 
