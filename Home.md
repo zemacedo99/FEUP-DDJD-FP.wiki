@@ -5,6 +5,12 @@ Explore the mysterious world of Lost Depths as you take on the role of a deep-se
 
 - [Introduction](Introduction)
 - [Game Concept Document](Game-Concept-Document)
+- [Concept Art](Concept-Art)
+- [Sound](Sound)
+- [Programming](Programming)
+- [User Interface](User-Interface)
+- [Game Play](Game-Play)
+- [Acknowledgements](Acknowledgements)
 
 ![Logo](https://img.itch.zone/aW1hZ2UvMjEyODMzNS8xMjU0MDE4Mi5wbmc=/original/%2FkwCl0.png)
 
