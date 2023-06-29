@@ -1,7 +1,7 @@
 # Premise
 When the game starts, the main character has crashed on an unknown planet. 
 The player takes on the role of a deep-sea fish species that finds itself alone and lost on this planet with no memory of how it got there. 
-The player must explore the planet, collecting missing pieces to fix a machine. 
+The player must explore the planet, collecting missing tapes by solving puzzles.
 As the player explores, they will gradually regain their memories and uncover the truth behind their mission.
 
 # Player motivation
