@@ -24,7 +24,7 @@ The first tape is the only one that can be found on the open world and serves as
 The second tape can be obtained by entering hole number 1. This first puzzle works as a tutorial for the main mechanic of the game: cloning. This way, the player only needs to step on the "door-opening" platform, record himself and then play the recording to get through the final door where the second tape can be found.
 
 [Second Tape Video](https://youtu.be/TlqGTQsBXjk)
-[![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/9182bdcd-cbaa-4e37-bebe-75dd313c8ca8)](https://youtu.be/TlqGTQsBXjk)
+[![image](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/9a7bc8f7-2bfa-4453-81a8-66a8f278a8cf)](https://youtu.be/TlqGTQsBXjk)
 
 ## Third Tape
 
