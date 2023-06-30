@@ -62,7 +62,7 @@ To complete the game and after uncovering the truth Luminar, the player is requi
 [![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/7335adc0-faa2-4105-8250-b097cfc7144c)](https://youtu.be/N7YfFYCe68g)
 
 
-### Commands
+## Commands
 
 In Lost Depths, mastering the game's controls is crucial for navigating the unknown planet and solving puzzles.
 Familiarize yourself with the following commands to make the most of your abilities.
