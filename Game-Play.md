@@ -31,7 +31,7 @@ The second tape can be obtained by entering hole number 1. This first puzzle wor
 The third tape can be found by entering hole number 2 and completing its correspondent puzzle. In this puzzle the cloning mechanic is even more explored by adding the ability for the player to have 2 distinct clones. This way, to solve the puzzle the player must clone on top of the first platform that gives him access to a second "door-opening" platform, where he can perform the second cloning which results in opening the final door where the third tape can be found.
 
 [Third Tape Video](https://youtu.be/3DOs9MizK9U)
-[![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/60d87bed-9ce3-42bf-b00b-433fb3fa9242)](https://youtu.be/3DOs9MizK9U)
+[![image](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/9bb9879a-7c9e-4297-9d7e-1088222f3740)](https://youtu.be/3DOs9MizK9U)
 
 ## Fourth Tape
 
