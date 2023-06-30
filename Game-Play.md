@@ -38,7 +38,7 @@ The third tape can be found by entering hole number 2 and completing its corresp
 The fourth tape is obtained by solving the puzzle correspondent to the hole number 3, which has the particularity of being the first hole inside a cave. This puzzle level introduces the player to the gravity boots mechanic where the player, by triggering the boots’ action, can revert gravity upside down. This way, to solve the puzzle the player must perform some gravity reversals to get to the "door-opening" platform, where he should clone himself. Then after some more "gravity reversing" to avoid deadly lasers, the player should open the door by playing the cloning record, granting access to the level exit room where the fourth tape can be found.
 
 [Fourth Tape Video](https://youtu.be/ZCv1p6KG2lQ)
-[![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/bda9868c-5df8-457c-b12f-56e88a54fdfb)](https://youtu.be/ZCv1p6KG2lQ)
+[![image](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/14f714e4-2e25-485c-bc86-71f31d198634)](https://youtu.be/ZCv1p6KG2lQ)
 
 ## Fifth Tape
 
