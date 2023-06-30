@@ -9,7 +9,8 @@ The game has two main missions, with the final objective of escaping from the pl
 
 Regarding the first mission, there are 6 tapes to be found. The first can be found on the open world, while the remaining can be found on the end of each puzzle level. In order to get to the different puzzle levels the player must find holes on the open world that will transport himself to the correspondent level. After concluding a level, the correspondent hole is filled with water, allowing the player to recharge his oxygen levels and thus allowing him to expand his search radius and find new holes that transports us to the next level.
 
-![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/55c490c5-6a60-46b1-88a0-6a43386d8fa0)
+![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/fb6351ab-4fe0-4f0e-b1fd-20c3e79ee1a2)
+
 
 ## First Tape
 
