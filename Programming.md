@@ -33,5 +33,5 @@ The main components that compose the structure of the project inside unity :
 
 4. **Packages**:  Unity's Package Manager was used to manage third-party packages .
 
-5. **Audio** : This folder contains the Reaper project, used for sound synthesis and editing, as well as the FMOD project used for integration, containing all the audio assets.
+5. **Audio** : This folder contains the Reaper project folder, used for sound synthesis and editing, as well as the FMOD project folder, used for integration, containing all the audio assets.
 
