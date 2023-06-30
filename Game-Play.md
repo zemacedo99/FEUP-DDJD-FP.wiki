@@ -62,6 +62,32 @@ To complete the game and after uncovering the truth Luminar, the player is requi
 [![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/7335adc0-faa2-4105-8250-b097cfc7144c)](https://youtu.be/N7YfFYCe68g)
 
 
+### Commands
+
+In Lost Depths, mastering the game's controls is crucial for navigating the unknown planet and solving puzzles.
+Familiarize yourself with the following commands to make the most of your abilities.
+
+- **Movement**: Use the **W, A, S, D** keys or the arrow keys to move your character in the desired direction.
+
+- **Jump**: Press the **Space bar** to make your character perform a jump. 
+
+- **Jetpack**: Perform a jump while in mid-air to activate your character's jetpack. The jetpack provides temporary propulsion, allowing you to reach higher areas or cover longer distances.
+
+- **Clone Mechanic**:
+  - **Record**: Press and hold the **Left Mouse Button** to record a clone of your character's movements.
+  - **Start Playback**: Press the **Q** key to start the playback of your recorded clone's movements.
+  - **Remove Clone**: Press the **E** key to remove the recorded clone from the environment.
+
+- **Activate Gravity Boots**: Press the **G** key to activate your character's gravity boots. This ability allows you to walk on ceilings, opening up new paths and puzzle-solving opportunities.
+
+- **Open Menu**: Press the **ESC** key to open the in-game menu. From here, you can access various options.
+
+- **Open Map**: Press the **M** key to open the game's map. Use the map to get an overview of the areas you've explored and to plan your next moves.
+
+- **Open Inventory**: Press the **I** key to open your character's inventory. Manage collected items and review discovered tapes.
+
+Enjoy your journey through the Lost Depths!
+
 
 
 
