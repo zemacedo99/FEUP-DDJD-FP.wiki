@@ -45,7 +45,7 @@ The fourth tape is obtained by solving the puzzle correspondent to the hole numb
 The fifth tape can be found by solving the puzzle correspondent to the hole number 4. In this puzzle level there are 3 doors that must be open in order to get to the tape. The first door can be opened by doing something like what is done on the third tape level, where a player should clone himself in order to get to the platform that opens the exit door. The complexity of this level relies on the fact that, afterwards, the player must recover the first cloning device and use it to record himself standing on the other "exit-door" platform and then running through the laser, which activates the opening of the final door. This way, the player gets to the level exit room where he can find the fifth tape.
 
 [Fifth Tape Video](https://youtu.be/IgQP6F5nJzI)
-[![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/de56b4d9-1eb4-4cc9-ae0b-0e2f56d2a40c)](https://youtu.be/IgQP6F5nJzI)
+[![image](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/ec332945-49b5-41b2-bbb1-488fc497f824)](https://youtu.be/IgQP6F5nJzI)
 
 ## Sixth Tape
 
