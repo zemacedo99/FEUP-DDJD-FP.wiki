@@ -9,7 +9,9 @@ The main menu presents a straightforward screen offering several options for the
 
 Upon loading the game, a black screen will display containing several sentences describing the current game situation. To skip to the final part of the introduction, the user has the option to click either the SPACE or ENTER key.
 
-![intro](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/b9103a7b-319a-47e8-9734-69924a5ab9a1)
+![intro](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/c4f2904e-c54d-446a-a167-70eda233e9fc)
+
+
 
 ## The Game
 
