@@ -53,14 +53,14 @@ The sixth and final tape can be obtained by entering hole number five and solvin
 
 
 [Sixth Tape Video](https://youtu.be/ntYPzVxygCc)
-[![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/e0813c15-1805-4af4-bfd9-78b04e8b5ec0)](https://youtu.be/ntYPzVxygCc)
+[![image](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/abcc29d0-bd91-4691-bdd2-8b3e3dfc8e34)](https://youtu.be/ntYPzVxygCc)
 
 # Escaping the planet
 
 To complete the game and after uncovering the truth Luminar, the player is required to escape the planet. To do this the player should head back to the spaceship located near the initial spawn point and simply press F to escape and fly away.
 
 [Escape Video](https://youtu.be/N7YfFYCe68g)
-[![image](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/abcc29d0-bd91-4691-bdd2-8b3e3dfc8e34)](https://youtu.be/N7YfFYCe68g)
+[](https://youtu.be/N7YfFYCe68g)
 
 
 # Commands
