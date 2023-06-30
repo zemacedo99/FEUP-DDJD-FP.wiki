@@ -16,7 +16,7 @@ Regarding the first mission, there are 6 tapes to be found. The first can be fou
 The first tape is the only one that can be found on the open world and serves as an introduction to the game's plot.
 
 [First Tape Video](https://youtu.be/qLmyu0p-8Ck)
-[![imagem](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/19de044e-afda-4a76-a605-21d0a8c0f51f)](https://youtu.be/qLmyu0p-8Ck)
+[![image](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56267869/6c791f05-81a5-40d5-83e7-754fa3d7eb6d)](https://youtu.be/qLmyu0p-8Ck)
 
 ## Second Tape
 
