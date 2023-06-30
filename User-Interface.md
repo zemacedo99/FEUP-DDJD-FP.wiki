@@ -21,7 +21,7 @@ Within the game, players will engage with two distinct environments: The Open Wo
 
 Immersed in darkness on an unfamiliar planet, the player's character awakens. In this environment, the player's oxygen level bar (health bar) is displayed on the bottom left corner, depleting with each movement. When the oxygen level becomes critically low, the bar becomes red and the intensity of the heartbeat and gasping sounds increases. The bottom right corner features a mini-map, which can be expanded to a full version by pressing the 'M' key. Players can control the field of view using their mouse and movement keys.
 
-![open_world](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/f1781d2b-9d01-43a3-9a66-aa4a353d94a4)
+![open_world](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/66fc8c2b-4a75-497a-a7a8-525bcd4113a5)
 
 
 ## The Puzzles
