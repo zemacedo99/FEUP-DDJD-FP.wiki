@@ -10,6 +10,8 @@ The Unity Asset Store is another valuable resource for developers. It offers a w
 
 With its versatility and robust feature set, Unity has become a popular choice for game development, from indie developers working on small projects to large studios creating AAA titles. Its scalability, ease of use, and extensive capabilities make it a go-to tool for creating high-quality games across various genres and platforms.
 
+![Screenshot_1](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/28938768/06c652ab-6a0d-4259-8d26-01712d566298)
+
 ## Why Unity?
 
 When it came to selecting a game development platform for this project, Unity was chosen due to its versatility and wide range of capabilities. 
