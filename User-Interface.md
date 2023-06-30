@@ -11,18 +11,18 @@ Upon loading the game, a black screen will display containing several sentences 
 
 ![intro](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/b9103a7b-319a-47e8-9734-69924a5ab9a1)
 
-### The Game
+## The Game
 
 Within the game, players will engage with two distinct environments: The Open World and The Puzzles.
 
-### The Open World
+## The Open World
 
 Immersed in darkness on an unfamiliar planet, the player's character awakens. In this environment, the player's oxygen level bar (health bar) is displayed on the bottom left corner, depleting with each movement. When the oxygen level becomes critically low, the bar becomes red and the intensity of the heartbeat and gasping sounds increases. The bottom right corner features a mini-map, which can be expanded to a full version by pressing the 'M' key. Players can control the field of view using their mouse and movement keys.
 
 ![open_world](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/f1781d2b-9d01-43a3-9a66-aa4a353d94a4)
 
 
-### The Puzzles
+## The Puzzles
 
 In this environment, the player no longer has an oxygen bar or mini-map. However, they gain access to specific items once collected.
 
@@ -49,6 +49,12 @@ The inventory screen is divided into two sections. The left side contains item s
 All the collectibles in the game are in game items. When the player approaches a collectible, a small message pops up to indicate its presence. Upon collection, the item is transferred to the player's inventory, accompanied by a reminder notification on the top left corner of the screen.
 
 ![Collectibles](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/1ef1205d-b804-458a-bbf2-7b698bef4c07)
+
+## Tutorial
+
+As the player collects new items with active abilities, a tutorial UI element will appear on the screen, providing instructions on how to use the acquired item. This UI element will guide the player through the mechanics and controls associated with the item, ensuring they understand its purpose and functionality.
+
+![cloning_tutorial](https://github.com/zemacedo99/FEUP-DDJD-FP/assets/56549301/508416e5-3233-4f08-89f8-d2543b4eac55)
 
 ## Narrative Screen
 
